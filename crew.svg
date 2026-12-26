@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 135" fill="none">
+  <ellipse cx="160" cy="119" rx="133" ry="10" fill="#362653" opacity=".16"/>
+  <g stroke="#241D3B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-9 75 80)">
+      <path fill="#FF8376" d="M29 104Q17 86 34 61L53 35Q68 17 87 35L112 65Q129 85 118 105Q111 119 87 119H56Q37 119 29 104Z"/>
+      <g fill="#FFFDF7"><ellipse cx="62" cy="70" rx="15" ry="19"/><ellipse cx="90" cy="70" rx="15" ry="19"/></g>
+      <g fill="#241D3B" stroke="none"><ellipse cx="69" cy="72" rx="6" ry="9"/><ellipse cx="97" cy="72" rx="6" ry="9"/></g>
+      <path d="M73 98Q80 103 87 96"/><path d="M42 89l-3 5m10-4-3 5" stroke="#B63F47" stroke-width="3"/>
+    </g>
+    <g transform="rotate(8 247 81)">
+      <path fill="#69E1B8" d="M205 107Q189 91 202 70Q190 45 216 39Q224 15 248 30Q273 17 281 43Q305 48 295 73Q313 98 291 111Q280 123 254 119L227 118Q212 118 205 107Z"/>
+      <g fill="#FFFDF7"><ellipse cx="230" cy="70" rx="15" ry="19"/><ellipse cx="258" cy="70" rx="15" ry="19"/></g>
+      <g fill="#241D3B" stroke="none"><ellipse cx="223" cy="72" rx="6" ry="9"/><ellipse cx="251" cy="72" rx="6" ry="9"/></g>
+      <path d="M234 98Q240 93 246 98"/><path d="M274 88l3 5m4-6 3 5" stroke="#238367" stroke-width="3"/>
+    </g>
+    <path fill="#FFCD39" d="M100 104Q93 88 108 52Q122 18 159 18Q198 18 211 53Q224 89 217 106Q208 126 161 125Q112 127 100 104Z"/>
+    <path fill="#241D3B" d="M107 57Q125 42 159 54Q193 42 212 57L213 77Q202 103 176 91L159 83L142 91Q116 103 105 77Z"/>
+    <g fill="#FFFDF7" stroke="none"><ellipse cx="139" cy="71" rx="15" ry="16"/><ellipse cx="179" cy="71" rx="15" ry="16"/></g>
+    <g fill="#241D3B" stroke="none"><ellipse cx="132" cy="71" rx="6" ry="9"/><ellipse cx="172" cy="71" rx="6" ry="9"/></g>
+    <path d="M147 103Q159 113 173 99"/>
+    <path d="M105 25l-9-10m18 4-3-12m102 20 10-10m-19 2 4-12"/>
+    <path fill="#FFFDF7" stroke-width="3" d="M22 20l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z M298 13l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/>
+  </g>
+</svg>

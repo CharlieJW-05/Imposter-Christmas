@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 367 78">
+<defs>
+<g id="word" fill="none" stroke-linejoin="round" stroke-linecap="square" transform="translate(9 3) skewX(-5)">
+<path d="M10 14V52 M34 52V14L49 39L64 14V52 M88 52V14H100C120 14 120 39 100 39H88 M141 13Q124 13 124 33T141 53T158 33T141 13 M199 17C181 5 158 23 185 32S191 62 171 49 M218 14H246 M232 14V52 M273 13Q256 13 256 33T273 53T290 33T273 13 M308 52V14H321C342 14 342 37 321 37H310 M321 37L337 53"/>
+</g></defs>
+<g stroke="#241d3b" stroke-width="21"><use href="#word" y="5"/><use href="#word"/></g>
+<use href="#word" stroke="#fffdf5" stroke-width="12"/>
+</svg>
